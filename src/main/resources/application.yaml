@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: Spring-ai-ollama
+  ai:
+    google:
+      genai:
+        api-key: ${AI_API_KEY}
